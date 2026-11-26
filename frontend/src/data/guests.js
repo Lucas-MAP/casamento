@@ -8,11 +8,11 @@ export const guests = [
   { name: "Thaiana patrícia doria alves braga", maxGuests: 0 },
   { name: "Charles albuquerque braga", maxGuests: 0 },
   { name: "Rita Alves", maxGuests: 0 },
+  { name: "Rafael Augusto Alves Campos", maxGuests: 0 },
 
   // FAMÍLIA 2
   { name: "Isabel Chagas", maxGuests: 0 },
   { name: "Taisa Pinheiro", maxGuests: 0 },
-  { name: "Joana Chagas Pinheiro", maxGuests: 0 },
   { name: "Augusto Belchior", maxGuests: 0 },
   { name: "João Paulo Pinheiro Santana", maxGuests: 0 },
   { name: "Benedita Chagas Pinheiro", maxGuests: 0 },
