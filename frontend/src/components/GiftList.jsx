@@ -1,3 +1,4 @@
+
 import { useState } from "react";
 import { motion } from "framer-motion";
 import coupleImg from "../assets/Fim_história.jpeg";
@@ -136,6 +137,7 @@ function GiftList() {
                 src={coupleImg}
                 className="w-full h-full object-cover hover:scale-105 transition-transform duration-1000"
                 referrerPolicy="no-referrer"
+                alt="Lucas e Jamilly"
               />
             </motion.div>
 
@@ -151,6 +153,14 @@ function GiftList() {
                 <br />
                 é recebido com muito carinho. 💙
               </p>
+
+              {/* BOTÃO PARA A PÁGINA DE PIX */}
+              <a
+                href="https://convite-lj.duckdns.org/?pagina=presentear&v=2"
+                className="inline-flex w-fit items-center justify-center gap-2 bg-[#1a3a5c] text-white px-8 py-4 rounded-full font-bold text-sm md:text-base shadow-lg hover:bg-black hover:scale-105 transition-all duration-300"
+              >
+                Presentear com Pix 💙
+              </a>
             </div>
           </div>
 
@@ -171,12 +181,12 @@ function GiftList() {
                     src={item.img}
                     className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
                     referrerPolicy="no-referrer"
+                    alt={item.nome}
                   />
                 </div>
 
-                {/* TEXO AJUSTADO */}
+                {/* TEXTO */}
                 <div className="p-5 text-center flex-grow flex flex-col justify-between">
-
                   <p className="text-sm md:text-[15px] font-serif italic text-[#1a3a5c]/80 leading-snug min-h-[84px] md:min-h-[72px] flex items-center justify-center px-1">
                     {item.nome}
                   </p>
@@ -184,7 +194,6 @@ function GiftList() {
                   <p className="font-display text-2xl text-[#1a3a5c] font-bold mt-2">
                     R$ {item.valor}
                   </p>
-
                 </div>
               </motion.div>
             ))}
@@ -196,7 +205,6 @@ function GiftList() {
               className="col-span-2 md:col-span-4 mt-4 bg-[#1a3a5c] rounded-[2.5rem] p-8 md:p-12 flex flex-col md:flex-row items-center justify-between gap-6 cursor-pointer hover:bg-black transition-all duration-500 shadow-xl"
             >
               <div className="flex flex-col text-center md:text-left gap-1">
-
                 <span className="text-white text-2xl md:text-3xl font-display leading-tight">
                   Escolher outro valor
                 </span>
@@ -204,7 +212,6 @@ function GiftList() {
                 <span className="text-white/60 text-sm font-serif italic">
                   Se preferir, sinta-se à vontade para nos presentear com o valor que desejar!💙
                 </span>
-
               </div>
 
               <div className="bg-white text-[#1a3a5c] px-10 py-4 rounded-full font-bold uppercase tracking-widest text-xs shadow-lg">
@@ -243,7 +250,6 @@ function GiftList() {
             </div>
 
             <div className="relative">
-
               <span className="absolute left-6 top-1/2 -translate-y-1/2 font-bold text-xl opacity-30">
                 R$
               </span>
@@ -256,7 +262,6 @@ function GiftList() {
                 autoFocus
                 className="w-full border-b-2 border-gray-100 pl-16 pr-6 py-6 text-4xl font-display outline-none focus:border-[#0c3969] transition-all bg-transparent"
               />
-
             </div>
 
             <button
